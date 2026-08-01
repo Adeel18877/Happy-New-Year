@@ -1,4 +1,4 @@
- <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="hi">
 <head>
 <meta charset="UTF-8">
@@ -42,6 +42,30 @@
 
   .all-done { margin-top: 20px; font-family: 'Kalam', cursive; font-size: 1.3rem; color: var(--deep-red); opacity: 0; transition: opacity 0.5s; }
   .all-done.show { opacity: 1; }
+
+  .letter-btn-wrap { text-align: center; margin-top: 36px; }
+  .letter-cta-btn {
+    display: inline-block;
+    padding: 14px 34px;
+    background: linear-gradient(135deg, var(--coral), var(--deep-red));
+    color: white;
+    font-family: 'Baloo 2', cursive;
+    font-weight: 700;
+    font-size: 1.15rem;
+    text-decoration: none;
+    border-radius: 50px;
+    box-shadow: var(--shadow);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    animation: btnPulse 1.8s ease-in-out infinite;
+  }
+  .letter-cta-btn:hover {
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  }
+  @keyframes btnPulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.04); }
+  }
 </style>
 </head>
 <body>
@@ -87,6 +111,10 @@
       <div class="promise"><div class="box">✓</div><span class="txt">Tumhe hamesha khush rakhunga — ye pakka hai</span></div>
     </div>
     <p class="all-done" id="allDone">saari promises pakki — ab sirf tum aur main 🩷</p>
+  </div>
+
+  <div class="letter-btn-wrap">
+    <a href="extra.html" class="letter-cta-btn">Click me 🩷</a>
   </div>
 </div>
 
