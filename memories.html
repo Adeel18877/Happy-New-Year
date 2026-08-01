@@ -1,1 +1,75 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Memories — Manahil</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@400;600;700&family=Kalam:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared.css">
+<style>
+  .timeline { position: relative; max-width: 620px; margin: 40px auto 0; padding-left: 34px; text-align: left; }
+  .timeline::before {
+    content: ""; position: absolute; left: 10px; top: 6px; bottom: 6px; width: 3px;
+    background: repeating-linear-gradient(to bottom, var(--coral) 0 8px, transparent 8px 16px);
+  }
+  .stop { position: relative; margin-bottom: 34px; opacity: 0; transform: translateX(-14px); animation: slideIn 0.6s ease forwards; }
+  .stop:nth-child(1) { animation-delay: 0.05s; }
+  .stop:nth-child(2) { animation-delay: 0.15s; }
+  .stop:nth-child(3) { animation-delay: 0.25s; }
+  .stop:nth-child(4) { animation-delay: 0.35s; }
+  .stop:nth-child(5) { animation-delay: 0.45s; }
+  .stop:nth-child(6) { animation-delay: 0.55s; }
+  @keyframes slideIn { to { opacity: 1; transform: translateX(0); } }
 
+  .dot {
+    position: absolute; left: -34px; top: 4px; width: 26px; height: 26px;
+    background: var(--deep-red); border-radius: 50%; display: flex; align-items: center; justify-content: center;
+    font-size: 0.9rem; box-shadow: 0 0 0 5px var(--cream), var(--shadow);
+  }
+  .stop:nth-child(3n+1) .dot { background: var(--purple); }
+  .stop:nth-child(3n+2) .dot { background: var(--deep-red); }
+  .stop:nth-child(3n) .dot { background: var(--teal); }
+
+  .card { background: white; border-radius: 14px; padding: 18px 22px; box-shadow: var(--shadow); }
+  .card h3 { font-size: 1.05rem; color: var(--deep-red); margin-bottom: 5px; }
+  .card p { font-size: 0.98rem; color: var(--plum); line-height: 1.5; }
+
+  .nav-end { margin-top: 46px; }
+</style>
+</head>
+<body>
+
+<nav class="topbar">
+  <div class="tabs">
+    <a href="index.html">Welcome</a>
+    <a href="memories.html" class="on">Memories</a>
+    <a href="wish.html">Make a Wish</a>
+    <a href="letter.html">Letter</a>
+    <a href="extra.html">PS 😏</a>
+  </div>
+</nav>
+
+<div class="wrap">
+  <span class="eyebrow">🩷 a little timeline</span>
+  <h1 class="display" style="font-size:clamp(1.6rem,5vw,2.3rem);">Kuch reasons, ek chhoti si list mein</h1>
+
+  <div class="timeline">
+    <div class="stop"><div class="dot">😄</div><div class="card"><h3>Tumhari smile</h3><p>Kisi bhi bure din ko seconds mein theek kar deti hai.</p></div></div>
+    <div class="stop"><div class="dot">🫶</div><div class="card"><h3>Tumhara caring hona</h3><p>Jitna tum sabka khayal rakhti ho, utna koi aur nahi rakhta.</p></div></div>
+    <div class="stop"><div class="dot">😂</div><div class="card"><h3>Chhoti baatein, bade adventures</h3><p>Tumhare saath simple sa din bhi ek kahani ban jata hai.</p></div></div>
+    <div class="stop"><div class="dot">🌙</div><div class="card"><h3>Raat ki baatein</h3><p>Wo saari baatein jo sirf hum dono jaante hain.</p></div></div>
+    <div class="stop"><div class="dot">💪</div><div class="card"><h3>Strong aur soft dono</h3><p>Ye combination bahut rare hota hai — tum dono ek saath ho.</p></div></div>
+    <div class="stop"><div class="dot">🏡</div><div class="card"><h3>Ghar jaisi feeling</h3><p>Tum jahan ho, wahi apna ghar lagta hai.</p></div></div>
+  </div>
+
+  <div class="nav-end">
+    <a href="wish.html" class="btn alt">Ab ek wish maango 🎈</a>
+  </div>
+</div>
+
+<footer class="sign">banaya gaya bahut saare pyaar se, sirf tumhare liye 🎈</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
