@@ -1,0 +1,45 @@
+<!DOCTYPE html><html lang="hi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Pinkie Promise 🩷</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Playfair+Display:ital@0;1&display=swap">
+<style>
+:root{--b1:#fff1f4;--b2:#ffd0e0;--card:rgba(255,255,255,.78);--ink:#4a1f2e;--ac:#d6336c;--soft:#8a4b5f;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root{--b1:#2a0f1a;--b2:#4a1630;--card:rgba(255,255,255,.09);--ink:#ffe8ee;--ac:#ff8fb0;--soft:#f3bccd}}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:linear-gradient(160deg,var(--b1),var(--b2)) fixed;color:var(--ink);font-family:'Playfair Display',Georgia,serif;overflow-x:hidden}
+.fx{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+.fx span{position:absolute;bottom:-40px;opacity:.55;animation:up linear infinite}
+@keyframes up{to{transform:translateY(-112vh) rotate(30deg);opacity:0}}
+main{position:relative;max-width:560px;margin:0 auto;padding:26px 18px 44px;animation:in .9s ease}
+@keyframes in{from{opacity:0;transform:translateY(16px)}}
+h1{font-family:'Dancing Script',cursive,serif;font-size:2.5rem;color:var(--ac);text-align:center;margin:8px 0 2px;line-height:1.15}
+.sub{text-align:center;color:var(--soft);font-style:italic;margin:0 0 20px}
+.card{background:var(--card);backdrop-filter:blur(8px);border-radius:22px;padding:18px 20px;margin:14px 0;box-shadow:0 8px 24px rgba(214,51,108,.16);line-height:1.8;font-size:1.04rem}
+.card p{margin:0}
+.big{font-size:3.2rem;text-align:center;animation:beat 1.4s infinite}
+@keyframes beat{50%{transform:scale(1.15)}}
+.btn{display:block;width:100%;margin:26px 0 0;padding:15px;border:0;border-radius:40px;background:linear-gradient(90deg,#ff5c8a,var(--ac));color:#fff;font:inherit;font-size:1.1rem;text-align:center;text-decoration:none;box-shadow:0 8px 20px rgba(214,51,108,.38);animation:glow 2s infinite}
+@keyframes glow{50%{box-shadow:0 8px 30px rgba(255,92,138,.7)}}
+.dots{text-align:center;margin-top:16px;color:var(--soft);letter-spacing:6px}
+.sign{text-align:right;font-family:'Dancing Script',cursive,serif;font-size:1.7rem;color:var(--ac);margin-top:8px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.chip{background:var(--card);border-radius:18px;padding:14px 10px;text-align:center;font-size:.95rem;box-shadow:0 6px 16px rgba(214,51,108,.14)}
+.chip b{display:block;font-size:1.8rem}
+.tap{cursor:pointer;text-align:center}
+.tap .big{cursor:pointer;user-select:none}
+#msg{min-height:3.2em;color:var(--ac);font-style:italic;text-align:center;margin-top:8px}
+</style></head><body><div class="fx" id="fx"></div><main>
+
+<div class="big" id="env" style="cursor:pointer">💌</div>
+<h1>Pinkie Promise 🩷😛</h1>
+<p class="sub">Uper Letter per click kar nawww yaar 🌚</p>
+<div class="card" id="letter" style="display:none"><p>Meri pyaari Manahil, meri Guriya, meri Rasmalai,<br><br>Ye naya saal tumhe dher saari khushiyan, sukoon aur kamyabi de. Mera wada hai ki main hamesha tumhare saath rahunga, tumhe hasata rahunga aur kabhi akela feel nahi hone dunga.<br><br>Ek din ye doori khatam hogi, aur hum saath baith kar chai peeyenge, purani baatein yaad karenge aur muskuraenge ki humne kitna intezaar kiya. Us din ka sapna main roz dekhta hoon. 🏡<br><br>Tum meri strength ho, meri dua ho, meri poori duniya ho. Mujhe aise hi hamesha pyaar karti rehna. I love you, Manahil. ❤️</p><div class="sign">Hamesha sirf tumhara, Adeel 💍</div></div>
+<div class="grid">
+<div class="chip"><b>🍮</b>Meethi si Rasmalai</div>
+<div class="chip"><b>🪆</b>Pyaari si Guriya</div>
+<div class="chip"><b>🎆</b>Naya saal mubarak</div>
+<div class="chip"><b>♾️</b>Hamesha saath</div></div>
+<a class="btn" href="index.html">I love you the mostest ever Meri piyari si duniya 😛</a>
+<div class="dots">○ ○ ●</div>
+</main><script>
+var f=document.getElementById('fx'),e=['🎆','💖','🍮','🪆','✨','🌹'];
+for(var i=0;i<18;i++){var s=document.createElement('span');s.textContent=e[i%e.length];s.style.left=Math.random()*100+'%';s.style.fontSize=14+Math.random()*18+'px';s.style.animationDuration=9+Math.random()*10+'s';s.style.animationDelay=-Math.random()*15+'s';f.appendChild(s)}
+document.getElementById('env').onclick=function(){this.textContent='💖';document.getElementById('letter').style.display='block';document.querySelector('.sub').textContent='Naya saal mubarak, meri jaan 🎉'};</script></body></html>
